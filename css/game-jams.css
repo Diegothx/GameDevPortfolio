@@ -9,12 +9,12 @@
   justify-content: center;
   background: var(--color-bg-secondary);
   color: white;
+  margin-bottom: 50px;
 }
 
 .game-jams-container {
   width: 100%;
   max-width: var(--container-max-width);
-
   align-items: center;
   gap: 80px;
 }
