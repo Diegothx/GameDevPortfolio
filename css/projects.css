@@ -5,6 +5,7 @@
 .projects {
   background-color: var(--color-bg-primary);
 }
+
 .projects-container {
   width: var(--container-max-width);
   margin: auto;
