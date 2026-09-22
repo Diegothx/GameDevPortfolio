@@ -22,7 +22,6 @@
   padding: 25px 0;
   display: flex;
   justify-content: center;
-  font-size: 3rem;
   line-height: 1.1;
 }
 
@@ -37,16 +36,12 @@
 }
 
 .game-jam-card h3 {
-  font-family: var(--font-display);
-  font-size: 28px;
   line-height: 1.1;
   letter-spacing: -1px;
 }
 
 .game-jam-card p {
   margin-top: 18px;
-
-  color: var(--muted);
   font-size: 14px;
   line-height: 1.8;
 }

@@ -75,9 +75,6 @@
 ========================================================= */
 
 .hero h1 {
-  font-family: var(--font-family-display);
-
-  font-size: 55px;
   font-weight: 700;
   line-height: 1;
 
