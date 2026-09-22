@@ -1,0 +1,73 @@
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+  background: var(--color-bg-primary);
+  padding: 30px;
+}
+
+.contact-container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+}
+
+/* SOCIAL */
+.contact-socials {
+  text-align: center;
+}
+.contact-email {
+  margin-bottom: 15px;
+}
+.contact-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.contact-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.contact-links svg {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+
+  color: white;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+.contact-links a {
+  position: relative;
+}
+
+.contact-links a:hover::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--color-accent);
+}
+.contact-links a:hover {
+  transform: translateY(-3px);
+}
+
+.contact-links a:hover svg {
+  transform: scale(1.1);
+  opacity: 1;
+  color: var(--color-accent);
+}
