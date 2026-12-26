@@ -23,7 +23,6 @@
   background: transparent;
 
   color: var(--color-text-secondary);
-  font-size: 16px;
 
   cursor: pointer;
 
@@ -34,8 +33,6 @@
 
 .dropbtn span {
   margin-left: 5px;
-
-  font-size: 20px;
 }
 
 /* =========================================================
@@ -74,8 +71,6 @@
   padding: 14px 16px;
 
   color: var(--color-text-secondary);
-
-  font-size: 14px;
 
   transition:
     color 0.2s ease,

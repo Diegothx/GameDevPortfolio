@@ -42,8 +42,7 @@
 
 .game-jam-card p {
   margin-top: 18px;
-  font-size: 14px;
-  line-height: 1.8;
+  line-height: 1.5;
 }
 
 .game-jam-tag-list {
@@ -59,7 +58,6 @@
   border: 1px solid var(--color-border);
   border-radius: 4px;
   background-color: var(--color-bg-secondary);
-  font-size: 10px;
 }
 
 .game-jam-card-content {
