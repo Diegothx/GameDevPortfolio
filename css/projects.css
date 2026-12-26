@@ -107,7 +107,7 @@
   align-items: center;
   gap: var(--tags-gap);
 
-  margin-bottom: 20px;
+  margin-bottom: 15px;
 
   font-weight: 600;
 
@@ -133,13 +133,11 @@
    PROJECT TITLE
 ======================================== */
 
-.featured-info h3 {
-  margin: 0 0 25px;
+.featured-info h2 {
+  margin: 0 0 15px;
 
   font-weight: 700;
-  line-height: 1.05;
-
-  letter-spacing: -0.04em;
+  line-height: 1.05; 
 
   color: var(--color-text-primary);
 }
@@ -153,7 +151,7 @@
   flex-wrap: wrap;
   gap: var(--tags-gap);
 
-  margin-bottom: 30px;
+  margin-bottom: 15px;
 }
 
 .tag-list span {
