@@ -10,13 +10,12 @@
   background: var(--color-bg-secondary);
   color: white;
   margin-bottom: 50px;
+  padding-left: var(--horizontal-padding);
+  padding-right: var(--horizontal-padding);
 }
 
 .game-jams-container {
-  width: 100%;
-  max-width: var(--container-max-width);
   align-items: center;
-  gap: 80px;
 }
 .game-jams-container > h2 {
   padding: 25px 0;
@@ -27,7 +26,7 @@
 
 .game-jams-cards {
   display: flex;
-  gap: 30px;
+  gap: var(--container-gap);
 }
 
 .game-jam-card {
@@ -48,7 +47,7 @@
 .game-jam-tag-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 7px;
+  gap: var(--tags-gap);
 
   margin-top: 24px;
 }
@@ -68,4 +67,16 @@
 }
 .game-jam-image > img {
   transform: scale(1.1);
+}
+
+
+/* =========================
+   Game Jams - Mobile
+========================= */
+
+@media (max-width: 780px) { 
+
+  .game-jams-cards {
+    flex-direction: column;
+  }
 }

@@ -4,11 +4,11 @@
 
 .projects {
   background-color: var(--color-bg-primary);
+  padding-left: var(--horizontal-padding);
+  padding-right: var(--horizontal-padding);
 }
 
-.projects-container {
-  width: var(--container-max-width);
-  margin: auto;
+.projects-container { 
   padding-bottom: 20px;
 }
 
@@ -27,7 +27,7 @@
   display: grid;
   grid-template-columns: 2fr 1fr;
   align-items: center;
-  gap: 30px;
+  gap: var(--container-gap);
   margin-bottom: 40px;
 }
 
@@ -45,7 +45,6 @@
 .project-image {
   position: relative;
 
-  width: 100%;
   aspect-ratio: 16 / 10;
 
   overflow: hidden;
@@ -106,7 +105,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: var(--tags-gap);
 
   margin-bottom: 20px;
 
@@ -152,7 +151,7 @@
 .tag-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 9px;
+  gap: var(--tags-gap);
 
   margin-bottom: 30px;
 }
@@ -190,7 +189,7 @@
 .project-link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: var(--tags-gap);
 
   padding: 10px 0;
 
@@ -218,4 +217,22 @@
   color: var(--color-accent-hover);
 
   border-color: var(--color-accent-hover);
+}
+
+
+/* =========================
+   PROJECT - Mobile
+========================= */
+
+@media (max-width: 780px) {
+  .featured-project,
+  .featured-project:nth-of-type(2) {
+    grid-template-columns: 1fr;
+    margin-bottom: 50px;
+  }
+
+  .featured-project .project-image {
+    grid-row: 1;
+  }
+
 }

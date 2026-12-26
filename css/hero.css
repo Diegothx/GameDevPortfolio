@@ -5,6 +5,9 @@
 .hero {
   position: relative;
 
+  padding-left: var(--horizontal-padding);
+  padding-right: var(--horizontal-padding);
+
   width: 100%;
   min-height: calc(100vh - 50px);
 
@@ -67,7 +70,6 @@
   max-width: var(--container-max-width);
 
   margin: 0 auto;
-  padding: 80px 5%;
 }
 
 /* =========================================================

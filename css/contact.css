@@ -7,11 +7,6 @@
   padding: 30px;
 }
 
-.contact-container {
-  max-width: var(--container-max-width);
-  margin: 0 auto;
-}
-
 /* SOCIAL */
 .contact-socials {
   text-align: center;
